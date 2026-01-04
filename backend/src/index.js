@@ -23,7 +23,7 @@ app.use(cookieParser());
 app.use(
   cors({
     origin: process.env.NODE_ENV === "production" 
-      ? ["http://localhost:8080", "http://localhost"] 
+      ? ["http://13.201.122.229:8080", "http://localhost"] 
       : "http://localhost:5173",
     credentials: true,
   })
